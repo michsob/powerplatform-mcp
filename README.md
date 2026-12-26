@@ -175,6 +175,15 @@ List tools stop at `maxRecords` and say so: `hasMore` is true when more rows mat
 | `get-workflow-definition` | XAML definition or summary | `workflowId` | `summary` |
 | `get-ootb-workflows` | Background, BPFs, actions, on-demand | | `maxRecords`, `categories` |
 
+#### Approvals
+
+Everyone's Power Automate approvals in the environment, read from Dataverse. Who an approval is waiting on is worked out from its requests: only the current step of a sequential approval counts, and people who have already answered are left out.
+
+| Tool | Description | Required Params | Optional |
+|------|-------------|-----------------|----------|
+| `get-approvals` | List approvals, oldest first, with who each is waiting on | | `includeFinished`, `waitingOn`, `titleContains`, `openForDays`, `maxRecords` |
+| `get-approval` | One approval step by step: answers, comments, reassignments, and who can still answer with which responses | `approvalId` | `includeDetails` |
+
 #### Business Rules
 
 | Tool | Description | Required Params | Optional |
@@ -367,6 +376,12 @@ A table goes into a solution the ways the maker portal offers: `--include all` (
 workflows                                  [--active] [--max <n>]
 workflow-definition <workflowId>           [--summary]
 ootb-workflows                             [--categories <0,1,2,3,4>] [--max <n>]
+```
+
+#### Approvals
+```
+approvals                                  [--all] [--waiting-on <name>] [--title <text>] [--open-for-days <n>] [--max <n>]
+approval <approvalId>                      [--details]
 ```
 
 #### Business Rules
