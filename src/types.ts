@@ -8,6 +8,7 @@ import type { BusinessRuleService } from "./services/businessrule-service.js";
 import type { FlowService } from "./services/flow-service.js";
 import type { SolutionService } from "./services/solution-service.js";
 import type { WorkflowService } from "./services/workflow-service.js";
+import type { ApprovalService } from "./services/approval-service.js";
 import type { ConfigurationService } from "./services/configuration-service.js";
 import type { SecurityRoleService } from "./services/security-role-service.js";
 import type { ServiceEndpointService } from "./services/service-endpoint-service.js";
@@ -32,6 +33,7 @@ export interface ServiceContext {
   getFlowService: () => FlowService;
   getSolutionService: () => SolutionService;
   getWorkflowService: () => WorkflowService;
+  getApprovalService: () => ApprovalService;
   getConfigurationService: () => ConfigurationService;
   getSecurityRoleService: () => SecurityRoleService;
   getServiceEndpointService: () => ServiceEndpointService;

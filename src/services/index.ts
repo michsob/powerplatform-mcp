@@ -8,6 +8,7 @@ export { BusinessRuleService } from './businessrule-service.js';
 export { FlowService } from './flow-service.js';
 export { SolutionService } from './solution-service.js';
 export { WorkflowService } from './workflow-service.js';
+export { ApprovalService } from './approval-service.js';
 export { ConfigurationService } from './configuration-service.js';
 export { maskEnvironmentVariables, ENVIRONMENT_VARIABLE_TYPES } from './environment-variable-masking.js';
 export { SecurityRoleService } from './security-role-service.js';
